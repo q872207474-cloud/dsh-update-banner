@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DSH update banner",
+    "description": "Checks for a new DSH version in the background at startup and daily, and scrolls a notice banner across the top of the page when one is available.",
+    "detail": "docs/DETAIL.md"
+  }
+}

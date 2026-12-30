@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DSH 更新提示横幅",
+    "description": "后台检查 DSH 新版本：启动时和每天检查一次，有新版本时在页面顶部滚动播放提示横幅；没有新版本时不显示。",
+    "detail": "docs/DETAIL.md"
+  }
+}
